@@ -1,0 +1,30 @@
+name: Generate DevOps Whale 🐳
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily update
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+
+      - name: Generate Whale Animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: nasirhayat028
+          outputs: |
+            dist/whale.svg
+            dist/whale.gif
+
+      - name: Push Whale Animation
+        uses: EndBug/add-and-commit@v9
+        with:
+          author_name: "GitHub Whale Bot"
+          author_email: "whale-bot@github.com"
+          message: "chore: update whale animation"
+          add: "dist/"
