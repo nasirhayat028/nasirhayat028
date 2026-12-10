@@ -11,7 +11,7 @@
 
 ### 👋 About Me
 
-DevOps & Cloud Engineer from Pakistan, completing my BS in Computer Science at Kohat University of Science & Technology (KUST). I completed a three-month remote DevOps internship at Rhombix Technologies (Aug–Nov 2026), where I worked on Git & GitHub, Docker, Kubernetes, and monitoring tools. I build and break real infrastructure in public and write about what I learn.
+DevOps & Cloud Engineer from Pakistan, completing my BS in Computer Science at Kohat University of Science & Technology (KUST). I build and break real infrastructure in public and write about what I learn.
 
 ---
 
@@ -45,7 +45,6 @@ DevOps & Cloud Engineer from Pakistan, completing my BS in Computer Science at K
 ### 🌱 My Journey
 - ✅ Started with **Frontend** (React, HTML/CSS, Bootstrap, Tailwind)
 - ✅ Learned **Backend** (Node.js, Express, Python, C++)
-- ✅ Completed a **DevOps internship at Rhombix Technologies** (Git, Docker, Kubernetes, monitoring)
 - 🚀 Now focused on **DevOps & Cloud Engineering** (AWS, EKS, Docker, Kubernetes, CI/CD, GitOps, observability)
 
 ---
