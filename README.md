@@ -49,6 +49,11 @@ DevOps & Cloud Engineer from Pakistan, completing my BS in Computer Science at K
 
 ---
 
+### 🏅 Community & Certifications
+- **DevFest Peshawar 2026: Agents of Change** — Certificate of Participation, GDG Peshawar (December 2026)
+
+---
+
 ### 📌 Featured Projects
 
 | Project | What it is |
